@@ -18,7 +18,7 @@ const CONFIG = {
   SEGUNDOS_PASE: 3,            // velocidad del pase automático
 
   // ---- Conexión, redes y contacto ----
-  SCRIPT_URL: "https://script.google.com/macros/s/AKfycbypocoWEG3PELzTag4CDRzx596Od5hezb8p9j0WN2eU4dLaYTFbsMResTn2tHkaJlhFDw/exec",                 // URL de Apps Script (termina en /exec)
+  SCRIPT_URL: "https://script.google.com/macros/s/AKfycbwczSR6WR_6Ly706KnrUJ6aZdCNXGBPiF7YYpWO00Y-tYIM5LPvunOFrkrtbojv53yH/exec",                 // URL de Apps Script (termina en /exec)
   FACEBOOK: "#",
   TIKTOK: "#",
   INSTAGRAM: "#",
