@@ -25,9 +25,9 @@ const CONFIG = {
   YOUTUBE: "#",
   WHATSAPP: "527227569999",       // 52 + tu número a 10 dígitos, sin espacios
   // Datos para el aviso de privacidad
-  RESPONSABLE: "[KOOZA Event Production]",
+  RESPONSABLE: "KOOZA Event Production",
  // DOMICILIO: "[Tu domicilio para oír y recibir notificaciones]",
-  CORREO: "[koozaoficial@gmail.com]",
+  CORREO: "koozaoficial@gmail.com",
   DIAS_CONSERVACION: 90,
   FECHA_AVISO: "27 de noviembre de 2026"
 };
